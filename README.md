@@ -2,8 +2,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=200&section=header&text=Lucas%20Sampaio&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20de%20Software&descAlignY=58&descSize=16" width="100%" alt="Banner Lucas Sampaio" />
 
-  <h3>Desenvolvedor de Software em formação</h3>
-  <p>Ciência da Computação • Tecnologia • Desenvolvimento</p>
+  <h3>Estudante de Ciência da Computação</h3>
 
 </div>
 
@@ -20,8 +19,6 @@ Também possuo conhecimentos em desenvolvimento web e gosto de transformar o que
 ---
 
 ## Tecnologias e ferramentas
-
-Tecnologias com as quais trabalho e estudo, organizadas por familiaridade:
 
 <div align="center">
 
